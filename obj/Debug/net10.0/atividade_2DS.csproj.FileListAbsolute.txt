@@ -1,0 +1,14 @@
+D:\atividade_2DS\bin\Debug\net10.0\atividade_2DS.exe
+D:\atividade_2DS\bin\Debug\net10.0\atividade_2DS.deps.json
+D:\atividade_2DS\bin\Debug\net10.0\atividade_2DS.runtimeconfig.json
+D:\atividade_2DS\bin\Debug\net10.0\atividade_2DS.dll
+D:\atividade_2DS\bin\Debug\net10.0\atividade_2DS.pdb
+D:\atividade_2DS\obj\Debug\net10.0\atividade_2DS.GeneratedMSBuildEditorConfig.editorconfig
+D:\atividade_2DS\obj\Debug\net10.0\atividade_2DS.AssemblyInfoInputs.cache
+D:\atividade_2DS\obj\Debug\net10.0\atividade_2DS.AssemblyInfo.cs
+D:\atividade_2DS\obj\Debug\net10.0\atividade_2DS.csproj.CoreCompileInputs.cache
+D:\atividade_2DS\obj\Debug\net10.0\atividade_2DS.dll
+D:\atividade_2DS\obj\Debug\net10.0\refint\atividade_2DS.dll
+D:\atividade_2DS\obj\Debug\net10.0\atividade_2DS.pdb
+D:\atividade_2DS\obj\Debug\net10.0\atividade_2DS.genruntimeconfig.cache
+D:\atividade_2DS\obj\Debug\net10.0\ref\atividade_2DS.dll
