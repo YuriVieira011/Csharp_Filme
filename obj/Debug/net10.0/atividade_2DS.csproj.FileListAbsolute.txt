@@ -12,3 +12,4 @@ D:\atividade_2DS\obj\Debug\net10.0\refint\atividade_2DS.dll
 D:\atividade_2DS\obj\Debug\net10.0\atividade_2DS.pdb
 D:\atividade_2DS\obj\Debug\net10.0\atividade_2DS.genruntimeconfig.cache
 D:\atividade_2DS\obj\Debug\net10.0\ref\atividade_2DS.dll
+D:\atividade_2DS\obj\Debug\net10.0\atividade_2DS.sourcelink.json

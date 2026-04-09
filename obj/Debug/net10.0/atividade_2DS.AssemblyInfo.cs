@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("atividade_2DS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3e578b0c518fe519442fb862a2f94416a5317c34")]
 [assembly: System.Reflection.AssemblyProductAttribute("atividade_2DS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("atividade_2DS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

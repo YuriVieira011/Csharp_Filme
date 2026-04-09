@@ -9,7 +9,7 @@ class Program
         Categoria B = new Categoria("Drama");
 
 
-        Filme filme1 = new Filme("Vingadores", 143, A);
+        Filme filme1 = new Filme("Vingadores", 143, A );
         Filme filme2 = new Filme("O Poderoso Chefao", 175, B);
         Filme filme3 = new Filme("Velozes e Furiosos", 130, A);
 
@@ -19,4 +19,3 @@ class Program
         filme3.Exibir();
     }
 }
-
