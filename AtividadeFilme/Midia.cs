@@ -6,13 +6,6 @@ namespace atividade_2DS.AtividadeFilme
         public int? Duracao { get; }
         public Categoria Genero { get; }
 
-        public Midia(string? titulo, int? duracao, Categoria genero)
-        {
-            Genero = genero;
-            Titulo = titulo;
-            Duracao = duracao;
-        }
-
         public void Exibir()
         {
             if (Titulo == "" || Titulo == null)
